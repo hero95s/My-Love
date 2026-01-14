@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> لحب حياتي 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-glow"></div>
+
+  <main class="wrap">
+    <header class="top">
+      <div class="badge">To My Love Teeba</div>
+      <h2>كل ما تضوجين او اكون مموجود تكدرين تدخلين هنا  💘</h2>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <label class="label">اختَر سؤال</label>
+        <select id="preset" class="control">
+          <option value="">— اختر سؤال —</option>
+          <option>شكد تحبني؟</option>
+          <option>مشتاقلي؟</option>
+          <option>شنو أكثر شي تحبه بيّ؟</option>
+          <option>تريد تبقى وياي لو تروح؟</option>
+          <option>شكد أغليك عندك؟</option>
+          <option>اذا زعلت شتسوي؟</option>
+          <option>أحلى ذكرى بيناتنا شنو؟</option>
+          <option>تغار عليّ؟</option>
+          <option>شنو اسم الدلع اللي تحبه؟</option>
+          <option>تقبل نتصالح بسرعة؟</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label class="label">أو اكتب سؤالك</label>
+        <div class="inline">
+          <input id="question" class="control" type="text" placeholder="مثال: شكد تحبني؟" />
+          <button id="askBtn" class="btn primary">اسأل 💌</button>
+        </div>
+        <div class="hint">ملاحظة: إذا اخترت من القائمة راح ينكتب تلقائياً.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- زر المودال الجديد -->
+      <div class="row">
+        <button id="loveAskOpen" class="btn">أكدر أسأل سؤال؟ 😳💞</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="answerBox">
+        <div class="answerTitle">الجواب</div>
+        <div id="answer" class="answerText">اكتب سؤال حتى يظهر الجواب هنا… 💗</div>
+        <div class="actions">
+          <button id="copyBtn" class="btn">نسخ الجواب</button>
+          <button id="shareBtn" class="btn">مشاركة</button>
+          <button id="clearBtn" class="btn danger">مسح</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>صُمم بحب 💞</span>
+    </footer>
+  </main>
+
+  <div id="heartsLayer" class="heartsLayer" aria-hidden="true"></div>
+
+  <!-- Love Modal -->
+  <div id="loveModal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" id="loveModalBackdrop"></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="loveModalTitle">
+      <div class="modal__top">
+        <div class="modal__title" id="loveModalTitle">تحبيني؟ 💘</div>
+        <button class="modal__close" id="loveModalClose" aria-label="إغلاق">✕</button>
+      </div>
+
+      <div class="modal__msg" id="loveModalMsg">قولي الصدك… تحبيني؟ 😌💗</div>
+
+      <div class="modal__actions" id="loveModalActions">
+        <button id="btnSimpleLove" class="btn modalBtn">أحبك جدًا</button>
+        <button id="btnCrazyLove" class="btn primary modalBtn">
+          أحبككككك اعشقك اموت بيك انت الدنيا كلها حبي الاول والاخير النفس مالتي 💖
+        </button>
+      </div>
+
+      <div class="modal__hint">  </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
